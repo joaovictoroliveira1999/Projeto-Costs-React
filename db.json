@@ -1,0 +1,74 @@
+{
+  "projects": [
+    {
+      "id": "8559",
+      "name": "Projeto Atualizado",
+      "budget": "1300",
+      "category": {
+        "id": "2",
+        "name": "Desenvolvimento"
+      },
+      "cost": 0,
+      "services": []
+    },
+    {
+      "id": "09ed",
+      "name": "Novo Projeto",
+      "budget": "9000",
+      "category": {
+        "id": "4",
+        "name": "Planejamento"
+      },
+      "cost": 702,
+      "services": [
+        {
+          "name": "Meu novo serviço",
+          "cost": "102",
+          "description": "Faz isso aqui",
+          "id": "7b53f1ac-c057-4bab-9928-8c2045fadb2f"
+        },
+        {
+          "name": "Meu novo serviço",
+          "cost": "100",
+          "description": "Faz isso aqui",
+          "id": "783b0170-262b-4df1-b72e-7bfca58302ea"
+        },
+        {
+          "name": "Contratar Dev PHP ",
+          "cost": "500",
+          "description": "Vai criar a função de envio de e-mails",
+          "id": "c8fac9a2-9e91-4a6e-bcb9-b1a583405403"
+        }
+      ]
+    },
+    {
+      "id": "e886",
+      "name": "Meu projeto 3",
+      "budget": "9000",
+      "category": {
+        "id": "2",
+        "name": "Desenvolvimento"
+      },
+      "cost": 0,
+      "services": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Infra"
+    },
+    {
+      "id": "2",
+      "name": "Desenvolvimento"
+    },
+    {
+      "id": "3",
+      "name": "Design"
+    },
+    {
+      "id": "4",
+      "name": "Planejamento"
+    }
+  ]
+}
